@@ -43,7 +43,6 @@
             background-color: #f4f9fc;
             color: #0f172a;
         }
-        /* Strict Logo Lock */
         .nav-logo-lock {
             width: 46px !important;
             height: 46px !important;
@@ -72,14 +71,12 @@
                 height: 142px !important;
             }
         }
-        /* Royal Ocean Blue Hero Overlay (#066699) */
         .hero-bg {
             background: linear-gradient(135deg, rgba(3, 53, 82, 0.94) 0%, rgba(6, 102, 153, 0.89) 55%, rgba(4, 74, 112, 0.95) 100%),
                         url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1920&q=80');
             background-size: cover;
             background-position: center;
         }
-        /* Smooth Auto-Scrolling Marquee Strip (Pause on Hover) */
         .marquee-wrapper {
             overflow: hidden;
             white-space: nowrap;
@@ -97,7 +94,6 @@
             0% { transform: translateX(0%); }
             100% { transform: translateX(-50%); }
         }
-        /* Seva Card Hover Effects */
         .seva-card {
             transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
@@ -112,7 +108,6 @@
         .seva-card:hover .img-zoom {
             transform: scale(1.08);
         }
-        /* Language Active Pill */
         .lang-btn.active {
             background-color: #066699;
             color: #ffffff;
@@ -128,8 +123,8 @@
             <span class="mx-4 text-amber-300">🐾 "જે પણ નાની સેવા કરે, એ દરેક વ્યક્તિ જીવસેવક છે!"</span>
             <span class="mx-4">🙏 તમારા પૈસા, તમારી સેવા, તમારા પરિવાર સાથે — 100% ફ્રી વિશ્વવ્યાપી જીવસેવા અભિયાન</span>
             <span class="mx-4 text-sky-300">🏆 ગૌરવની વાત: આપણી નિઃસ્વાર્થ સેવાની નોંધ વનતારા (Vantara) સુધી પહોંચી છે!</span>
-            <span class="mx-4 text-amber-300">🤝 નાના-મોટા જીવદયા ટ્રસ્ટોને આગળ લાવવા ફ્રી Website, Logo, Collab & Reels Views સપોર્ટ</span>
-            <span class="mx-4 text-emerald-300">📲 WhatsApp ગ્રુપમાં જોડાઈને રોજ ડેઈલી સેવાના સ્ટેટસ અને પ્રેરણા મેળવો</span>
+            <span class="mx-4 text-amber-300">📱 Instagram (15.8K+) • Facebook (20K+) • YouTube (230+ Sub, 143 Videos)</span>
+            <span class="mx-4 text-emerald-300">🤝 નાના-મોટા જીવદયા ટ્રસ્ટોને આગળ લાવવા ફ્રી Website, Logo, Collab & Reels Views સપોર્ટ</span>
             <!-- Duplicate -->
             <span class="mx-4 text-amber-300">🐾 "જે પણ નાની સેવા કરે, એ દરેક વ્યક્તિ જીવસેવક છે!"</span>
             <span class="mx-4">🙏 તમારા પૈસા, તમારી સેવા, તમારા પરિવાર સાથે — 100% ફ્રી વિશ્વવ્યાપી જીવસેવા અભિયાન</span>
@@ -141,7 +136,6 @@
     <header class="bg-white/95 backdrop-blur-md shadow-md sticky top-0 z-50 border-b-2 border-[#066699]/20 w-full">
         <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex justify-between items-center gap-2">
             
-            <!-- Brand Logo & Name -->
             <a href="#home" class="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
                 <img src="jivsevaklogo.jpg" 
                      onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=JS&background=066699&color=fff&size=128&bold=true';" 
@@ -160,10 +154,8 @@
                 </div>
             </a>
 
-            <!-- Right Controls: 3-Language Switcher + Desktop Nav + Mobile Menu -->
             <div class="flex items-center gap-2 sm:gap-4 flex-shrink-0">
-                
-                <!-- 3-Language Switcher (Gujarati Default, Hindi, English) -->
+                <!-- 3-Language Switcher -->
                 <div class="flex items-center bg-[#e6f3fa] p-1 rounded-full border border-[#066699]/30 text-[11px] sm:text-xs font-extrabold">
                     <button onclick="setLanguage('gu')" id="btn-gu" class="lang-btn active px-2 sm:px-2.5 py-1 rounded-full transition">ગુજરાતી</button>
                     <button onclick="setLanguage('hi')" id="btn-hi" class="lang-btn text-[#066699] px-2 sm:px-2.5 py-1 rounded-full transition">हिंदी</button>
@@ -174,7 +166,8 @@
                 <nav class="hidden xl:flex space-x-5 font-bold text-slate-700 items-center text-sm">
                     <a href="#vision" data-i18n="nav_vision" class="hover:text-[#066699] transition">મહા-સંકલ્પ</a>
                     <a href="#sevas" data-i18n="nav_sevas" class="hover:text-[#066699] transition">૨૦+ જીવસેવાઓ</a>
-                    <a href="#trust-support" data-i18n="nav_trust" class="hover:text-[#066699] transition">ટ્રસ્ટ ફ્રી સપોર્ટ</a>
+                    <a href="#social" data-i18n="nav_social" class="hover:text-[#066699] transition">Insta / FB / YT</a>
+                    <a href="#trust-support" data-i18n="nav_trust" class="hover:text-[#066699] transition">ટ્રસ્ટ સપોર્ટ</a>
                     <a href="volunteer.html" data-i18n="nav_volunteer" class="text-[#066699] hover:underline font-extrabold">🪪 વોલેન્ટિયર કાર્ડ</a>
                     <a href="#join" data-i18n="nav_join" class="bg-[#066699] hover:bg-[#044a70] text-white px-5 py-2.5 rounded-full font-extrabold transition shadow-md">
                         🙏 પરિવારમાં જોડાવો
@@ -188,13 +181,14 @@
             </div>
         </div>
 
-        <!-- Mobile Dropdown Navigation -->
+        <!-- Mobile Dropdown -->
         <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2.5 shadow-2xl font-bold text-sm">
             <a href="#home" data-i18n="nav_home" class="mobile-link block text-slate-800 hover:text-[#066699] py-2 border-b border-slate-100">🏠 મુખ્ય પૃષ્ઠ</a>
-            <a href="#vision" data-i18n="nav_vision" class="mobile-link block text-slate-800 hover:text-[#066699] py-2 border-b border-slate-100">✨ આપણો મહા-સંકલ્પ (તમારી સેવા, તમારા પરિવાર સાથે)</a>
+            <a href="#vision" data-i18n="nav_vision" class="mobile-link block text-slate-800 hover:text-[#066699] py-2 border-b border-slate-100">✨ આપણો મહા-સંકલ્પ</a>
             <a href="#sevas" data-i18n="nav_sevas" class="mobile-link block text-slate-800 hover:text-[#066699] py-2 border-b border-slate-100">🐾 ૨૦+ અબોલ જીવ સેવાઓ</a>
+            <a href="#social" data-i18n="nav_social" class="mobile-link block text-[#066699] py-2 border-b border-slate-100">📱 Instagram, Facebook & YouTube Live</a>
             <a href="#vantara" data-i18n="nav_vantara" class="mobile-link block text-amber-700 hover:text-[#066699] py-2 border-b border-slate-100">🏆 વનતારા (Vantara) સુધી પહોંચેલી સેવા</a>
-            <a href="#trust-support" data-i18n="nav_trust" class="mobile-link block text-slate-800 hover:text-[#066699] py-2 border-b border-slate-100">🤝 ટ્રસ્ટ માટે ફ્રી Website, Logo & Views સપોર્ટ</a>
+            <a href="#trust-support" data-i18n="nav_trust" class="mobile-link block text-slate-800 hover:text-[#066699] py-2 border-b border-slate-100">🤝 ટ્રસ્ટ ફ્રી સપોર્ટ</a>
             <a href="volunteer.html" data-i18n="nav_volunteer" class="mobile-link block text-[#066699] py-2 border-b border-slate-100">🪪 વોલેન્ટિયર પોસ્ટર / ID કાર્ડ બનાવો</a>
             <a href="#join" data-i18n="nav_join" class="mobile-link block bg-[#066699] text-white text-center py-3 rounded-xl font-extrabold shadow-md mt-2">🙏 જીવસેવક પરિવારમાં જોડાવો</a>
         </div>
@@ -204,7 +198,6 @@
     <section id="home" class="hero-bg text-white py-12 sm:py-20 px-4 text-center relative overflow-hidden">
         <div class="max-w-5xl mx-auto relative z-10">
             
-            <!-- Official Logo -->
             <div class="flex justify-center mb-5">
                 <div class="p-1.5 bg-gradient-to-tr from-amber-400 via-white to-[#0a82c2] rounded-full shadow-2xl inline-block">
                     <img src="jivsevaklogo.jpg" 
@@ -214,7 +207,6 @@
                 </div>
             </div>
 
-            <!-- Golden Core Slogan -->
             <div data-i18n="hero_badge" class="inline-block bg-white/15 backdrop-blur-md text-amber-300 text-xs sm:text-base font-black px-5 py-2 rounded-full mb-5 border border-amber-300/50 shadow-lg">
                 ✨ "જે પણ નાની સેવા કરે, એ દરેક વ્યક્તિ જીવસેવક છે" ✨
             </div>
@@ -228,7 +220,6 @@
                 જીવસેવક પરિવારનો બહુ મોટો સંકલ્પ છે — અહીં કોઈને એક રૂપિયો પણ દાન કે ફંડ આપવાની જરૂર નથી! દરેક વ્યક્તિ પોતાના ઘર, ગામ, શહેર કે દેશમાં રહીને પોતાના પરિવાર અને બાળકો સાથે <strong>ફ્રીમાં નાની-નાની જીવસેવા</strong> કરે, નાના વિડિયો બનાવે અને દુનિયાભરના લોકોને જીવદયાની પ્રેરણા આપે.
             </p>
 
-            <!-- Action Buttons (Including Volunteer Page & WhatsApp Daily Status Group) -->
             <div class="flex flex-col sm:flex-row justify-center gap-3.5 max-w-lg sm:max-w-none mx-auto">
                 <a href="volunteer.html" data-i18n="btn_volunteer" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black py-4 px-7 rounded-full shadow-2xl transition text-sm sm:text-base flex items-center justify-center gap-2">
                     <i class="fa-solid fa-id-card text-lg"></i> વોલેન્ટિયર તરીકે જોડાવો (પોસ્ટર બનાવો)
@@ -243,31 +234,35 @@
         </div>
     </section>
 
-    <!-- 4. LIVE IMPACT & SOCIAL REACH BAR -->
+    <!-- 4. LIVE 3-PLATFORM STATS BAR (INSTAGRAM + FACEBOOK + YOUTUBE) -->
     <section class="bg-[#044a70] text-white py-7 border-y-4 border-amber-400">
         <div class="max-w-6xl mx-auto px-4">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-                <div class="p-3.5 bg-[#033552]/80 rounded-2xl border border-sky-400/20">
-                    <div class="text-2xl sm:text-4xl font-black text-amber-300 mb-0.5">33,000+</div>
-                    <div data-i18n="stat_family" class="text-xs sm:text-sm text-sky-100 font-bold">જીવસેવક સોશિયલ પરિવાર</div>
-                </div>
-                <div class="p-3.5 bg-[#033552]/80 rounded-2xl border border-sky-400/20">
-                    <div class="text-2xl sm:text-4xl font-black text-sky-300 mb-0.5">8.1 લાખ+</div>
-                    <div data-i18n="stat_views" class="text-xs sm:text-sm text-sky-100 font-bold">માસિક પ્રેરણા Views</div>
-                </div>
-                <div class="p-3.5 bg-[#033552]/80 rounded-2xl border border-sky-400/20">
-                    <div class="text-2xl sm:text-4xl font-black text-emerald-300 mb-0.5">365 દિવસ</div>
-                    <div data-i18n="stat_days" class="text-xs sm:text-sm text-sky-100 font-bold">અવિરત નિઃસ્વાર્થ સેવા</div>
-                </div>
-                <div class="p-3.5 bg-[#033552]/80 rounded-2xl border border-sky-400/20">
-                    <div class="text-2xl sm:text-4xl font-black text-rose-300 mb-0.5">World-Wide</div>
-                    <div data-i18n="stat_world" class="text-xs sm:text-sm text-sky-100 font-bold">ગામે-ગામ & વિશ્વભરમાં ટીમ</div>
+                <a href="https://www.facebook.com/jivsevak/?hl=en" target="_blank" class="p-3.5 bg-[#033552]/90 hover:bg-[#033552] rounded-2xl border border-sky-400/30 transition block">
+                    <div class="text-xs text-sky-300 font-bold mb-1"><i class="fa-brands fa-facebook mr-1"></i> Facebook</div>
+                    <div class="text-2xl sm:text-4xl font-black text-white">20K+</div>
+                    <div class="text-[11px] sm:text-xs text-amber-300 font-bold mt-0.5">Live Followers</div>
+                </a>
+                <a href="https://www.instagram.com/jivsevak" target="_blank" class="p-3.5 bg-[#033552]/90 hover:bg-[#033552] rounded-2xl border border-pink-400/30 transition block">
+                    <div class="text-xs text-pink-300 font-bold mb-1"><i class="fa-brands fa-instagram mr-1"></i> Instagram</div>
+                    <div class="text-2xl sm:text-4xl font-black text-white">15.8K+</div>
+                    <div class="text-[11px] sm:text-xs text-amber-300 font-bold mt-0.5">632 Posts • 8.1L+ Views</div>
+                </a>
+                <a href="https://www.youtube.com/@jivsevak" target="_blank" class="p-3.5 bg-[#033552]/90 hover:bg-[#033552] rounded-2xl border border-red-400/30 transition block">
+                    <div class="text-xs text-red-300 font-bold mb-1"><i class="fa-brands fa-youtube mr-1"></i> YouTube</div>
+                    <div class="text-2xl sm:text-4xl font-black text-white">230+</div>
+                    <div class="text-[11px] sm:text-xs text-amber-300 font-bold mt-0.5">Subscribers • 143 Videos</div>
+                </a>
+                <div class="p-3.5 bg-[#033552]/90 rounded-2xl border border-emerald-400/30">
+                    <div class="text-xs text-emerald-300 font-bold mb-1"><i class="fa-solid fa-earth-americas mr-1"></i> કુલ પરિવાર</div>
+                    <div class="text-2xl sm:text-4xl font-black text-amber-300">36,000+</div>
+                    <div class="text-[11px] sm:text-xs text-sky-100 font-bold mt-0.5">World-Wide જીવસેવકો</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 5. INSPIRATIONAL SLOGANS & GRAND VISION ("તમારા પૈસા, તમારી સેવા, તમારા પરિવાર સાથે") -->
+    <!-- 5. INSPIRATIONAL SLOGANS & GRAND VISION -->
     <section id="vision" class="py-14 sm:py-20 px-4 max-w-7xl mx-auto">
         <div class="text-center max-w-3xl mx-auto mb-12">
             <span class="bg-[#e6f3fa] text-[#066699] font-extrabold uppercase tracking-wider text-xs sm:text-sm px-4 py-1.5 rounded-full border border-[#066699]/30 inline-block">
@@ -281,7 +276,6 @@
             </p>
         </div>
 
-        <!-- 4 Slogan Cards -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
             <div class="bg-white p-6 rounded-3xl shadow-md seva-card border-t-4 border-[#066699]">
                 <div class="w-12 h-12 bg-[#e6f3fa] text-[#066699] rounded-2xl flex items-center justify-center text-2xl mb-4 font-black">૧</div>
@@ -337,7 +331,7 @@
         </div>
     </section>
 
-    <!-- 6. 20+ ALL SMALL & BIG SEVAS WITH AUTO-MARQUEE + HOVER CARDS -->
+    <!-- 6. 20+ ALL SMALL & BIG SEVAS WITH PROFESSIONAL SMALL DESCRIPTIONS -->
     <section id="sevas" class="py-14 sm:py-20 bg-white border-y border-slate-200">
         <div class="max-w-7xl mx-auto px-4">
             <div class="text-center max-w-3xl mx-auto mb-10">
@@ -345,15 +339,15 @@
                     🐾 ૨૦+ નાની-મોટી અબોલ જીવ સેવાઓ
                 </span>
                 <h2 data-i18n="seva_heading" class="text-2xl sm:text-4xl font-black text-slate-900 mt-3 mb-3">
-                    આપણે રોજ કરતા હોઈએ તેવી તમામ નાની-નાની જીવસેવાઓ
+                    આપણી રોજિંદી અને નિઃસ્વાર્થ જીવસેવાઓ
                 </h2>
                 <p class="text-slate-600 text-sm sm:text-lg">
-                    કોઈપણ જીવ ભૂખ્યો કે તરસ્યો ન રહે — નીચેની ૨૦+ સેવાઓમાંથી તમે તમારા ઘર પાસે રોજ કોઈપણ સેવા શરૂ કરી શકો છો:
+                    દરેક જીવ પ્રત્યે કરુણા અને સંભાળ — નીચેની દરેક સેવા તમે તમારા ઘર કે વિસ્તારમાં સરળતાથી શરૂ કરી શકો છો:
                 </p>
             </div>
         </div>
 
-        <!-- LIVE AUTO-SCROLLING SEVA MARQUEE (20 SEVAS - PAUSES ON HOVER) -->
+        <!-- LIVE AUTO-SCROLLING SEVA MARQUEE -->
         <div class="bg-[#e6f3fa] py-4 mb-12 border-y border-[#066699]/20 marquee-wrapper">
             <div class="marquee-content gap-3 items-center">
                 <span class="bg-white text-[#066699] border border-[#066699]/30 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-sm mx-1.5 hover:bg-[#066699] hover:text-white transition">૧. 🐕 શ્વાનને પૌષ્ટિક શીરો સેવા</span>
@@ -376,117 +370,254 @@
                 <span class="bg-white text-[#066699] border border-[#066699]/30 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-sm mx-1.5 hover:bg-[#066699] hover:text-white transition">૧૮. 🧥 શિયાળામાં ગલુડિયાઓને ગરમ કોથળા-આશરો</span>
                 <span class="bg-white text-[#066699] border border-[#066699]/30 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-sm mx-1.5 hover:bg-[#066699] hover:text-white transition">૧૯. ☀️ ઉનાળામાં રસ્તા પર પાણીની ટાંકી</span>
                 <span class="bg-white text-[#066699] border border-[#066699]/30 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-sm mx-1.5 hover:bg-[#066699] hover:text-white transition">૨૦. 🌱 વૃક્ષારોપણ અને પક્ષીઓ માટે આશરો</span>
-                <!-- Duplicate for infinite loop -->
+                <!-- Duplicate -->
                 <span class="bg-white text-[#066699] border border-[#066699]/30 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-sm mx-1.5">૧. 🐕 શ્વાનને પૌષ્ટિક શીરો સેવા</span>
                 <span class="bg-white text-[#066699] border border-[#066699]/30 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-sm mx-1.5">૨. 🥛 ગલુડિયાઓને રોજ તાજું દૂધ</span>
                 <span class="bg-white text-[#066699] border border-[#066699]/30 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-sm mx-1.5">૩. 🫓 શેરીના શ્વાનને ગરમ રોટલી</span>
-                <span class="bg-white text-[#066699] border border-[#066699]/30 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-sm mx-1.5">૪. 💊 ખંજવાળ અને ચામડીના રોગની દવા</span>
             </div>
         </div>
 
-        <!-- 8 Detailed Photo Seva Cards (Hover to interact) -->
+        <!-- 8 Seva Cards with Crisp, Professional Descriptions -->
         <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             
             <!-- Card 1 -->
-            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200">
-                <div class="overflow-hidden h-48 relative">
-                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=700&q=80" alt="શ્વાન શીરો અને દૂધ" class="w-full h-full object-cover img-zoom">
-                    <span class="absolute top-3 right-3 bg-[#066699] text-white text-[11px] font-extrabold px-3 py-1 rounded-full">શ્વાન ભોજન 🐕</span>
+            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200 flex flex-col">
+                <div class="overflow-hidden h-44 relative">
+                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=700&q=80" alt="શ્વાન ભોજન સેવા" class="w-full h-full object-cover img-zoom">
+                    <span class="absolute top-3 right-3 bg-[#066699] text-white text-[11px] font-extrabold px-3 py-1 rounded-full">શ્વાન પોષણ 🐕</span>
                 </div>
-                <div class="p-5">
-                    <h3 class="text-lg font-black text-slate-900 mb-1.5">શીરો, દૂધ અને રોટલી સેવા</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">શેરીના શ્વાન અને નાના ગલુડિયાઓને પૌષ્ટિક શીરો, દૂધ અને રોટલી ખવડાવી ભૂખ સંતોષવાની સેવા.</p>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-black text-slate-900 mb-1.5">પૌષ્ટિક શીરો, દૂધ અને રોટલી</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            શેરીના શ્વાન અને નાના ગલુડિયાઓને નિયમિત પૌષ્ટિક શીરો, તાજું દૂધ અને ગરમ રોટલી આપી કુપોષણ અને ભૂખમરાથી બચાવવાની સેવા.
+                        </p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-[#066699] mt-3 block">✔ દૈનિક પોષણ અભિયાન</span>
                 </div>
             </div>
 
             <!-- Card 2 -->
-            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200">
-                <div class="overflow-hidden h-48 relative">
-                    <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=700&q=80" alt="ખંજવાળની દવા" class="w-full h-full object-cover img-zoom">
-                    <span class="absolute top-3 right-3 bg-rose-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">મેડિકલ સારવાર 💊</span>
+            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200 flex flex-col">
+                <div class="overflow-hidden h-44 relative">
+                    <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=700&q=80" alt="મેડિકલ સારવાર" class="w-full h-full object-cover img-zoom">
+                    <span class="absolute top-3 right-3 bg-rose-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">આરોગ્ય સંભાળ 💊</span>
                 </div>
-                <div class="p-5">
-                    <h3 class="text-lg font-black text-slate-900 mb-1.5">ખંજવાળના રોગની દવા સેવા</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">ચામડીના રોગ (ખંજવાળ) કે ઈજાથી પીડાતા શ્વાનને દૂધ કે ખોરાકમાં દવા આપીને સાજા કરવાની સેવા.</p>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-black text-slate-900 mb-1.5">ખંજવાળ & ચામડીના રોગની દવા</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            ચામડીના ચેપ (ખંજવાળ) કે નાની-મોટી ઈજાથી પીડાતા શ્વાનને દૂધ-ખોરાક દ્વારા જરૂરી દવાઓ આપી ઝડપથી સ્વસ્થ કરવાની સારવાર.
+                        </p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-rose-600 mt-3 block">✔ પ્રાથમિક મેડિકલ સપોર્ટ</span>
                 </div>
             </div>
 
             <!-- Card 3 -->
-            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200">
-                <div class="overflow-hidden h-48 relative">
-                    <img src="https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?auto=format&fit=crop&w=700&q=80" alt="વાંદરાઓને કેળા અને રોટલી" class="w-full h-full object-cover img-zoom">
+            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200 flex flex-col">
+                <div class="overflow-hidden h-44 relative">
+                    <img src="https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?auto=format&fit=crop&w=700&q=80" alt="વાનર સેવા" class="w-full h-full object-cover img-zoom">
                     <span class="absolute top-3 right-3 bg-amber-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">વાનર સેવા 🐒</span>
                 </div>
-                <div class="p-5">
-                    <h3 class="text-lg font-black text-slate-900 mb-1.5">વાંદરાઓને કેળા, ફ્રૂટ & રોટલી</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">દાદાના સ્વરૂપ એવા વાંદરાઓને તાજા કેળા, ફ્રૂટ, ચણા અને ગરમ રોટલીઓ ખવડાવવાની નિયમિત સેવા.</p>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-black text-slate-900 mb-1.5">વાંદરાઓને કેળા, ફ્રૂટ & રોટલી</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            વાનર સમૂહને કુદરતી અને સાત્વિક આહાર રૂપે તાજા કેળા, મોસમી ફળો, ચણા અને ગરમ રોટલી ખવડાવવાની પ્રેમપૂર્વક સેવા.
+                        </p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-amber-700 mt-3 block">✔ સાત્વિક ફળાહાર સેવા</span>
                 </div>
             </div>
 
             <!-- Card 4 -->
-            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200">
-                <div class="overflow-hidden h-48 relative">
+            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200 flex flex-col">
+                <div class="overflow-hidden h-44 relative">
                     <img src="https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=700&q=80" alt="ચકલીના માળા અને પાણીના કુંડા" class="w-full h-full object-cover img-zoom">
-                    <span class="absolute top-3 right-3 bg-sky-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">ચકલી & કુંડા 🐦</span>
+                    <span class="absolute top-3 right-3 bg-sky-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">આશરો & જળ 🐦</span>
                 </div>
-                <div class="p-5">
-                    <h3 class="text-lg font-black text-slate-900 mb-1.5">ચકલીના માળા & પાણીના કુંડા</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">ઘરે-ઘરે ચકલીના માળા (ઘરડી) બાંધવા અને પક્ષીઓની તરસ છિપાવવા રોજ તાજા પાણીના કુંડા ભરવા.</p>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-black text-slate-900 mb-1.5">ચકલીના માળા & પાણીના કુંડા</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            લુપ્ત થતી ચકલીઓના સંરક્ષણ માટે સુરક્ષિત માળા (ઘરડી) બાંધવા અને પક્ષીઓ માટે ઘરે-ઘરે સ્વચ્છ પાણીના કુંડા ભરવાની ઝુંબેશ.
+                        </p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-sky-700 mt-3 block">✔ પક્ષી સંરક્ષણ અભિયાન</span>
                 </div>
             </div>
 
             <!-- Card 5 -->
-            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200">
-                <div class="overflow-hidden h-48 relative">
+            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200 flex flex-col">
+                <div class="overflow-hidden h-44 relative">
                     <img src="https://images.unsplash.com/photo-1555169062-013468b47731?auto=format&fit=crop&w=700&q=80" alt="કબૂતર, મોર અને પોપટ ચણ" class="w-full h-full object-cover img-zoom">
                     <span class="absolute top-3 right-3 bg-emerald-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">પક્ષી ચણ 🕊️🦚</span>
                 </div>
-                <div class="p-5">
-                    <h3 class="text-lg font-black text-slate-900 mb-1.5">કબૂતર, મોર અને પોપટને ચણ</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">દરરોજ સવારે કબૂતર, મોર, પોપટ અને અન્ય પક્ષીઓને બાજરી, જુવાર, મકાઈ અને ફળ ખવડાવવાની સેવા.</p>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-black text-slate-900 mb-1.5">કબૂતર, મોર અને પોપટને ચણ</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            રોજ સવારે કબૂતર, રાષ્ટ્રીય પક્ષી મોર, પોપટ અને અન્ય પંખીઓને પૌષ્ટિક અનાજ, બાજરી, જુવાર અને તાજા ફળોની ચણ સેવા.
+                        </p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-emerald-700 mt-3 block">✔ નિયમિત અન્નદાન સેવા</span>
                 </div>
             </div>
 
             <!-- Card 6 -->
-            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200">
-                <div class="overflow-hidden h-48 relative">
+            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200 flex flex-col">
+                <div class="overflow-hidden h-44 relative">
                     <img src="https://images.unsplash.com/photo-1507666405895-422eee7d517f?auto=format&fit=crop&w=700&q=80" alt="ખિસકોલી સેવા" class="w-full h-full object-cover img-zoom">
-                    <span class="absolute top-3 right-3 bg-teal-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">ખિસકોલી સેવા 🐿️</span>
+                    <span class="absolute top-3 right-3 bg-teal-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">નાના જીવ 🐿️</span>
                 </div>
-                <div class="p-5">
-                    <h3 class="text-lg font-black text-slate-900 mb-1.5">ખિસકોલીઓને દાણા & મગફળી</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">બગીચા અને વૃક્ષો પર રહેતી નાની ખિસકોલીઓને પ્રેમથી દાણા, મગફળી અને ફળના ટુકડા ખવડાવવા.</p>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-black text-slate-900 mb-1.5">ખિસકોલીઓને દાણા & મગફળી</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            ઉદ્યાનો અને વૃક્ષો પર વસતી માસૂમ ખિસકોલીઓને મગફળી, દાણા અને ફળના ટુકડા ખવડાવી નાના જીવો પ્રત્યે સંવેદના જગાવવી.
+                        </p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-teal-700 mt-3 block">✔ સૂક્ષ્મ જીવદયા સેવા</span>
                 </div>
             </div>
 
             <!-- Card 7 -->
-            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200">
-                <div class="overflow-hidden h-48 relative">
+            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200 flex flex-col">
+                <div class="overflow-hidden h-44 relative">
                     <img src="https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?auto=format&fit=crop&w=700&q=80" alt="ગૌમાતા અને હાથી સેવા" class="w-full h-full object-cover img-zoom">
-                    <span class="absolute top-3 right-3 bg-purple-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">ગૌમાતા & હાથી 🐄🐘</span>
+                    <span class="absolute top-3 right-3 bg-purple-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">ગૌસેવા & જળચર 🐄🐘</span>
                 </div>
-                <div class="p-5">
-                    <h3 class="text-lg font-black text-slate-900 mb-1.5">ગૌમાતા, હાથી & જળચર સેવા</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">ગૌમાતાને લીલો ઘાસચારો, ગજરાજ (હાથી) ને ફળ, બતક-માછલીને લોટની ગોળી અને કીડીયારું પૂરવાની સેવા.</p>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-black text-slate-900 mb-1.5">ગૌમાતા, ગજરાજ & જળચર સેવા</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            ગૌમાતાને લીલો ઘાસચારો, ગજરાજ (હાથી) ને ફળ-ગોળ, બતક-માછલીને લોટની ગોળી અને કીડીઓના કીડીયારા પૂરવાની સર્વજીવ સેવા.
+                        </p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-purple-700 mt-3 block">✔ સર્વજીવ કલ્યાણ સેવા</span>
                 </div>
             </div>
 
             <!-- Card 8 -->
-            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200">
-                <div class="overflow-hidden h-48 relative">
+            <div class="bg-[#f4f9fc] rounded-3xl overflow-hidden shadow-md seva-card border border-slate-200 flex flex-col">
+                <div class="overflow-hidden h-44 relative">
                     <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=700&q=80" alt="શિયાળા-ઉનાળા રક્ષણ" class="w-full h-full object-cover img-zoom">
-                    <span class="absolute top-3 right-3 bg-indigo-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">ઋતુ રક્ષણ ☀️🧥</span>
+                    <span class="absolute top-3 right-3 bg-indigo-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full">ઋતુ સુરક્ષા ☀️🧥</span>
                 </div>
-                <div class="p-5">
-                    <h3 class="text-lg font-black text-slate-900 mb-1.5">શિયાળા-ઉનાળામાં જીવ રક્ષણ</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">ઠંડીમાં ગલુડિયાઓને ગરમ કોથળાનો આશરો અને કાળઝાળ ગરમીમાં પશુઓ માટે ઠંડા પાણીની વ્યવસ્થા.</p>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-black text-slate-900 mb-1.5">શિયાળા-ઉનાળામાં જીવ રક્ષણ</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            કડકડતી ઠંડીમાં ગલુડિયાઓને ગરમ કોથળા-આશરો અને ઉનાળાની ગરમીમાં રસ્તા પર પશુઓ માટે પાણીની ટાંકી ભરવાની સેવા.
+                        </p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-indigo-700 mt-3 block">✔ ૩૬૫ દિવસ ઋતુ સંભાળ</span>
                 </div>
             </div>
 
         </div>
     </section>
 
-    <!-- 7. FREE SUPPORT FOR OTHER TRUSTS & INSTITUTIONS (WEBSITE, LOGO, COLLAB, VIEWS) -->
+    <!-- 7. LIVE 3-PLATFORM SOCIAL MEDIA SHOWCASE (INSTAGRAM, FACEBOOK, YOUTUBE) -->
+    <section id="social" class="py-14 sm:py-20 bg-[#f4f9fc] px-4 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto text-center">
+            <span class="bg-[#e6f3fa] text-[#066699] font-extrabold text-xs sm:text-sm px-4 py-1.5 rounded-full uppercase inline-block border border-[#066699]/30">
+                📱 અમારા ત્રણેય ઓફિશિયલ સોશિયલ એકાઉન્ટ્સ (36,000+ પરિવાર)
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-3 mb-3">
+                Instagram, Facebook અને YouTube પર લાઈવ જોડાવો!
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-lg max-w-2xl mx-auto mb-10">
+                તમારા વિસ્તારમાં કરેલી સેવાનો વિડિયો અમને મોકલો — અમે તેને અમારા ત્રણેય પ્લેટફોર્મ પર શેર કરીને હજારો લોકોને પ્રેરણા આપીશું:
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Instagram Card (15.8K+ Followers, 632 Posts) -->
+                <div class="bg-gradient-to-br from-purple-700 via-pink-600 to-orange-500 text-white p-7 rounded-3xl shadow-xl seva-card flex flex-col justify-between">
+                    <div>
+                        <i class="fa-brands fa-instagram text-5xl mb-3"></i>
+                        <h3 class="text-2xl font-black mb-1">Instagram</h3>
+                        <p class="text-amber-200 text-xs font-extrabold mb-3">@jivsevak</p>
+                        <div class="bg-black/25 rounded-2xl p-3 mb-4 grid grid-cols-3 gap-2 text-center border border-white/20">
+                            <div>
+                                <div class="text-lg font-black">15.8K+</div>
+                                <div class="text-[10px] uppercase opacity-90">Followers</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-black">632</div>
+                                <div class="text-[10px] uppercase opacity-90">Posts</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-black">8.1L+</div>
+                                <div class="text-[10px] uppercase opacity-90">Views</div>
+                            </div>
+                        </div>
+                        <p class="text-xs opacity-95 mb-5 leading-relaxed">
+                            રોજેરોજના સેવા Reels અને તમારી ટીમના વિડિયો પર Collab કરવા માટે અહીં જોડાવો.
+                        </p>
+                    </div>
+                    <a href="https://www.instagram.com/jivsevak" target="_blank" class="bg-white text-pink-600 font-black py-3 px-6 rounded-full shadow hover:bg-slate-100 transition block text-sm">
+                        Instagram પર ફોલો કરો
+                    </a>
+                </div>
+
+                <!-- Facebook Card (20K+ Followers) -->
+                <div class="bg-gradient-to-br from-[#066699] to-blue-800 text-white p-7 rounded-3xl shadow-xl seva-card flex flex-col justify-between">
+                    <div>
+                        <i class="fa-brands fa-facebook text-5xl mb-3"></i>
+                        <h3 class="text-2xl font-black mb-1">Facebook Page</h3>
+                        <p class="text-sky-200 text-xs font-extrabold mb-3">jivsevak family</p>
+                        <div class="bg-black/25 rounded-2xl p-3 mb-4 grid grid-cols-2 gap-2 text-center border border-white/20">
+                            <div>
+                                <div class="text-lg font-black text-amber-300">20K+</div>
+                                <div class="text-[10px] uppercase opacity-90">Live Followers</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-black">2M+</div>
+                                <div class="text-[10px] uppercase opacity-90">Total Reach</div>
+                            </div>
+                        </div>
+                        <p class="text-xs opacity-95 mb-5 leading-relaxed">
+                            "નાની નાની જીવસેવા, મોટો બદલાવ" — અમારા 20,000+ ફોલોઅર્સ ધરાવતા ફેસબુક પેજ સાથે જોડાવો.
+                        </p>
+                    </div>
+                    <a href="https://www.facebook.com/jivsevak/?hl=en" target="_blank" class="bg-white text-[#066699] font-black py-3 px-6 rounded-full shadow hover:bg-slate-100 transition block text-sm">
+                        Facebook પેજમાં જોડાવો
+                    </a>
+                </div>
+
+                <!-- YouTube Card (230 Subscribers, 143 Videos) -->
+                <div class="bg-gradient-to-br from-red-600 to-rose-800 text-white p-7 rounded-3xl shadow-xl seva-card flex flex-col justify-between">
+                    <div>
+                        <i class="fa-brands fa-youtube text-5xl mb-3"></i>
+                        <h3 class="text-2xl font-black mb-1">YouTube Channel</h3>
+                        <p class="text-red-200 text-xs font-extrabold mb-3">@Jivsevak</p>
+                        <div class="bg-black/25 rounded-2xl p-3 mb-4 grid grid-cols-2 gap-2 text-center border border-white/20">
+                            <div>
+                                <div class="text-lg font-black text-amber-300">230+</div>
+                                <div class="text-[10px] uppercase opacity-90">Subscribers</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-black">143</div>
+                                <div class="text-[10px] uppercase opacity-90">Seva Videos</div>
+                            </div>
+                        </div>
+                        <p class="text-xs opacity-95 mb-5 leading-relaxed">
+                            અબોલ જીવોની સેવા, રેસ્ક્યુ અને પ્રેરણાદાયી Shorts તથા વિડિયો જોવા માટે સબ્સ્ક્રાઇબ કરો.
+                        </p>
+                    </div>
+                    <a href="https://www.youtube.com/@jivsevak" target="_blank" class="bg-white text-red-600 font-black py-3 px-6 rounded-full shadow hover:bg-slate-100 transition block text-sm">
+                        YouTube સબ્સ્ક્રાઇબ કરો
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FREE SUPPORT FOR OTHER TRUSTS & INSTITUTIONS -->
     <section id="trust-support" class="py-14 sm:py-20 px-4 bg-[#e6f3fa] border-b border-[#066699]/20">
         <div class="max-w-6xl mx-auto">
             <div class="text-center max-w-3xl mx-auto mb-12">
@@ -523,7 +654,7 @@
                         <i class="fa-solid fa-arrows-to-circle"></i>
                     </div>
                     <h3 class="text-lg font-black text-slate-900 mb-2">Insta & FB Collab + Views</h3>
-                    <p class="text-xs sm:text-sm text-slate-600">તમારા સેવા વિડિયો પર અમારા 33,000+ ફોલોઅર્સવાળા એકાઉન્ટ સાથે Collab અને Repost કરીને Views વધારી આપીશું.</p>
+                    <p class="text-xs sm:text-sm text-slate-600">તમારા સેવા વિડિયો પર અમારા 36,000+ ફોલોઅર્સવાળા એકાઉન્ટ સાથે Collab અને Repost કરીને Views વધારી આપીશું.</p>
                 </div>
 
                 <div class="bg-white p-6 rounded-3xl shadow-md seva-card border-b-4 border-emerald-600 text-center">
@@ -546,53 +677,9 @@
         </div>
     </section>
 
-    <!-- 8. SOCIAL MEDIA CHANNELS (INSTAGRAM, FACEBOOK, YOUTUBE) -->
-    <section id="social" class="py-14 sm:py-20 bg-white px-4">
-        <div class="max-w-6xl mx-auto text-center">
-            <span class="bg-[#e6f3fa] text-[#066699] font-extrabold text-xs sm:text-sm px-4 py-1.5 rounded-full uppercase inline-block">
-                📱 આપણું ડિજિટલ નેટવર્ક
-            </span>
-            <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-3 mb-3">
-                Instagram, Facebook અને YouTube પર જોડાવો!
-            </h2>
-            <p class="text-slate-600 text-sm sm:text-lg max-w-2xl mx-auto mb-10">
-                તમારા વિસ્તારમાં કરેલી સેવાનો વિડિયો અમને મોકલો — અમે તેને અમારા પેજ પર શેર કરીને હજારો લોકો સુધી પહોંચાડીશું:
-            </p>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="bg-gradient-to-br from-purple-700 via-pink-600 to-orange-500 text-white p-7 rounded-3xl shadow-xl seva-card">
-                    <i class="fa-brands fa-instagram text-5xl mb-3"></i>
-                    <h3 class="text-2xl font-black mb-1">Instagram</h3>
-                    <p class="text-amber-200 text-xs font-extrabold mb-4">@jivsevak • 14.8K+ Followers • 8.1L+ Views</p>
-                    <a href="https://instagram.com/jivsevak" target="_blank" class="bg-white text-pink-600 font-black py-3 px-6 rounded-full shadow hover:bg-slate-100 transition block text-sm">
-                        Instagram પર ફોલો & Collab કરો
-                    </a>
-                </div>
-
-                <div class="bg-gradient-to-br from-[#066699] to-blue-800 text-white p-7 rounded-3xl shadow-xl seva-card">
-                    <i class="fa-brands fa-facebook text-5xl mb-3"></i>
-                    <h3 class="text-2xl font-black mb-1">Facebook Page</h3>
-                    <p class="text-sky-200 text-xs font-extrabold mb-4">jivsevak family • 18K+ Followers</p>
-                    <a href="https://facebook.com" target="_blank" class="bg-white text-[#066699] font-black py-3 px-6 rounded-full shadow hover:bg-slate-100 transition block text-sm">
-                        Facebook પેજમાં જોડાવો
-                    </a>
-                </div>
-
-                <div class="bg-gradient-to-br from-red-600 to-rose-800 text-white p-7 rounded-3xl shadow-xl seva-card">
-                    <i class="fa-brands fa-youtube text-5xl mb-3"></i>
-                    <h3 class="text-2xl font-black mb-1">YouTube Channel</h3>
-                    <p class="text-red-200 text-xs font-extrabold mb-4">JivSevak Family Official</p>
-                    <a href="https://youtube.com" target="_blank" class="bg-white text-red-600 font-black py-3 px-6 rounded-full shadow hover:bg-slate-100 transition block text-sm">
-                        YouTube સબ્સ્ક્રાઇબ કરો
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 9. JOIN FORM (WORLD-WIDE VOLUNTEER & TRUST SUPPORT REGISTRATION) -->
-    <section id="join" class="py-14 sm:py-20 bg-[#f4f9fc] px-4 border-t border-slate-200">
-        <div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-2xl p-6 sm:p-10 border-2 border-[#066699]/30">
+    <!-- 9. JOIN FORM -->
+    <section id="join" class="py-14 sm:py-20 bg-white px-4">
+        <div class="max-w-2xl mx-auto bg-[#f4f9fc] rounded-3xl shadow-2xl p-6 sm:p-10 border-2 border-[#066699]/30">
             <div class="text-center mb-6">
                 <div class="flex justify-center mb-3">
                     <img src="jivsevaklogo.jpg" 
@@ -613,23 +700,23 @@
             <form id="jivsevakForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
                 <div>
                     <label class="block text-xs sm:text-sm font-extrabold text-slate-700 mb-1">તમારું નામ અથવા ટ્રસ્ટનું નામ *</label>
-                    <input type="text" id="fname" required placeholder="દા.ત. રમેશભાઈ પટેલ / ગૌસેવા ટ્રસ્ટ" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#066699] bg-slate-50 font-semibold text-sm">
+                    <input type="text" id="fname" required placeholder="દા.ત. રમેશભાઈ પટેલ / ગૌસેવા ટ્રસ્ટ" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#066699] bg-white font-semibold text-sm">
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                         <label class="block text-xs sm:text-sm font-extrabold text-slate-700 mb-1">WhatsApp મોબાઇલ નંબર *</label>
-                        <input type="tel" id="fphone" required placeholder="+91 9876543210" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#066699] bg-slate-50 font-semibold text-sm">
+                        <input type="tel" id="fphone" required placeholder="+91 9876543210" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#066699] bg-white font-semibold text-sm">
                     </div>
                     <div>
                         <label class="block text-xs sm:text-sm font-extrabold text-slate-700 mb-1">ગામ / શહેર / દેશ (City & Country) *</label>
-                        <input type="text" id="fcity" required placeholder="દા.ત. ગાંધીનગર, ગુજરાત / USA / UK" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#066699] bg-slate-50 font-semibold text-sm">
+                        <input type="text" id="fcity" required placeholder="દા.ત. ગાંધીનગર, ગુજરાત / USA / UK" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#066699] bg-white font-semibold text-sm">
                     </div>
                 </div>
 
                 <div>
                     <label class="block text-xs sm:text-sm font-extrabold text-slate-700 mb-1">તમારો હેતુ પસંદ કરો *</label>
-                    <select id="fpurpose" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#066699] bg-slate-50 font-semibold text-sm">
+                    <select id="fpurpose" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#066699] bg-white font-semibold text-sm">
                         <option value="Join Village/City Seva Team">મારા ગામ/City માં પરિવાર સાથે ફ્રી સેવા ટીમમાં જોડાવું છે</option>
                         <option value="Trust Free Website/Logo/Views">અમારા ટ્રસ્ટ માટે ફ્રી Website / Logo / Collab & Views સપોર્ટ જોઈએ છે</option>
                         <option value="Daily Seva Video & Status">રોજ ઘર પાસે સેવા કરી વિડિયો મોકલવા છે & ડેઈલી સ્ટેટસ ગ્રુપમાં જોડાવું છે</option>
@@ -668,9 +755,9 @@
             <p class="text-xs sm:text-sm text-amber-300 mb-5 font-bold">"જે પણ નાની સેવા કરે, એ દરેક વ્યક્તિ જીવસેવક છે" | 🙏 સેવા • 💖 શ્રદ્ધા • 🤝 વિશ્વાસ</p>
             
             <div class="flex justify-center space-x-6 mb-6 text-2xl">
-                <a href="https://instagram.com/jivsevak" target="_blank" aria-label="Instagram" class="text-pink-400 hover:scale-110 transition"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="text-sky-400 hover:scale-110 transition"><i class="fa-brands fa-facebook"></i></a>
-                <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="text-red-400 hover:scale-110 transition"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/jivsevak" target="_blank" aria-label="Instagram" class="text-pink-400 hover:scale-110 transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/jivsevak/?hl=en" target="_blank" aria-label="Facebook" class="text-sky-400 hover:scale-110 transition"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.youtube.com/@jivsevak" target="_blank" aria-label="YouTube" class="text-red-400 hover:scale-110 transition"><i class="fa-brands fa-youtube"></i></a>
                 <a href="https://chat.whatsapp.com/HHj0iQsahDM5B9n" target="_blank" aria-label="WhatsApp" class="text-emerald-400 hover:scale-110 transition"><i class="fa-brands fa-whatsapp"></i></a>
             </div>
             
@@ -682,19 +769,13 @@
 
     <!-- MULTI-LANGUAGE & INTERACTIVE SCRIPT -->
     <script>
-        // Mobile Menu Toggle
         const menuBtn = document.getElementById('menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const mobileLinks = document.querySelectorAll('.mobile-link');
 
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-        });
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        mobileLinks.forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
 
-        // Form Submit
         function handleFormSubmit(e) {
             e.preventDefault();
             document.getElementById('successAlert').classList.remove('hidden');
@@ -702,7 +783,6 @@
             window.scrollTo({ top: document.getElementById('successAlert').offsetTop - 120, behavior: 'smooth' });
         }
 
-        // 3-Language Dictionary (Default: Gujarati 'gu', Hindi 'hi', English 'en')
         const translations = {
             gu: {
                 brand_name: "જીવસેવક પરિવાર",
@@ -710,8 +790,9 @@
                 nav_home: "🏠 મુખ્ય પૃષ્ઠ",
                 nav_vision: "મહા-સંકલ્પ",
                 nav_sevas: "૨૦+ જીવસેવાઓ",
+                nav_social: "Insta / FB / YT",
                 nav_vantara: "🏆 વનતારા (Vantara) સુધી પહોંચેલી સેવા",
-                nav_trust: "ટ્રસ્ટ ફ્રી સપોર્ટ",
+                nav_trust: "ટ્રસ્ટ સપોર્ટ",
                 nav_volunteer: "🪪 વોલેન્ટિયર કાર્ડ",
                 nav_join: "🙏 પરિવારમાં જોડાવો",
                 hero_badge: "✨ \"જે પણ નાની સેવા કરે, એ દરેક વ્યક્તિ જીવસેવક છે\" ✨",
@@ -720,13 +801,9 @@
                 btn_volunteer: "<i class='fa-solid fa-id-card text-lg'></i> વોલેન્ટિયર તરીકે જોડાવો (પોસ્ટર બનાવો)",
                 btn_whatsapp: "<i class='fa-brands fa-whatsapp text-xl'></i> WhatsApp ગ્રુપ (ડેઈલી સેવા સ્ટેટસ)",
                 btn_trust: "<i class='fa-solid fa-handshake-angle'></i> ટ્રસ્ટ / સંસ્થા ફ્રી સપોર્ટ",
-                stat_family: "જીવસેવક સોશિયલ પરિવાર",
-                stat_views: "માસિક પ્રેરણા Views",
-                stat_days: "અવિરત નિઃસ્વાર્થ સેવા",
-                stat_world: "ગામે-ગામ & વિશ્વભરમાં ટીમ",
                 vision_heading: "તમારા પૈસા, તમારી સેવા, તમારા પરિવાર સાથે!",
                 vision_sub: "અમારો સંકલ્પ કોઈ સંસ્થા કે વ્યક્તિ પાસેથી ફંડ ઉઘરાવવાનો નથી, પરંતુ વિશ્વના ખૂણે-ખૂણે વસતા દરેક પરિવારને પોતાના હાથે સેવા કરવા માટે પ્રેરિત કરવાનો છે.",
-                seva_heading: "આપણે રોજ કરતા હોઈએ તેવી તમામ નાની-નાની જીવસેવાઓ"
+                seva_heading: "આપણી રોજિંદી અને નિઃસ્વાર્થ જીવસેવાઓ"
             },
             hi: {
                 brand_name: "जीवसेवक परिवार",
@@ -734,8 +811,9 @@
                 nav_home: "🏠 मुख्य पृष्ठ",
                 nav_vision: "महा-संकल्प",
                 nav_sevas: "२०+ जीवसेवाएं",
+                nav_social: "Insta / FB / YT",
                 nav_vantara: "🏆 वनतारा (Vantara) तक पहुंची सेवा",
-                nav_trust: "ट्रस्ट फ्री सपोर्ट",
+                nav_trust: "ट्रस्ट सपोर्ट",
                 nav_volunteer: "🪪 वॉलंटियर कार्ड",
                 nav_join: "🙏 परिवार से जुड़ें",
                 hero_badge: "✨ \"जो भी छोटी सेवा करता है, वह हर व्यक्ति जीवसेवक है\" ✨",
@@ -744,13 +822,9 @@
                 btn_volunteer: "<i class='fa-solid fa-id-card text-lg'></i> वॉलंटियर बनें (ID पोस्टर बनाएं)",
                 btn_whatsapp: "<i class='fa-brands fa-whatsapp text-xl'></i> WhatsApp ग्रुप (डेली सेवा स्टेटस)",
                 btn_trust: "<i class='fa-solid fa-handshake-angle'></i> ट्रस्ट / संस्था फ्री सपोर्ट",
-                stat_family: "जीवसेवक सोशल परिवार",
-                stat_views: "मासिक प्रेरणा Views",
-                stat_days: "निरंतर निःस्वार्थ सेवा",
-                stat_world: "गांव-गांव और विश्वभर में टीम",
                 vision_heading: "आपका पैसा, आपकी सेवा, आपके परिवार के साथ!",
                 vision_sub: "हमारा संकल्प किसी से फंड इकट्ठा करने का नहीं है, बल्कि दुनिया के कोने-कोने में बसे हर परिवार को अपने हाथों से सेवा करने के लिए प्रेरित करना है।",
-                seva_heading: "हमारी रोज़ाना की सभी छोटी-बड़ी जीवसेवाएं"
+                seva_heading: "हमारी रोज़ाना की निःस्वार्थ जीवसेवाएं"
             },
             en: {
                 brand_name: "JivSevak Family",
@@ -758,8 +832,9 @@
                 nav_home: "🏠 Home",
                 nav_vision: "Grand Vision",
                 nav_sevas: "20+ Sevas",
-                nav_vantara: "🏆 Seva Recognized up to Vantara",
-                nav_trust: "Free Trust Support",
+                nav_social: "Insta / FB / YT",
+                nav_vantara: "🏆 Recognized up to Vantara",
+                nav_trust: "Trust Support",
                 nav_volunteer: "🪪 Volunteer Card",
                 nav_join: "🙏 Join Family",
                 hero_badge: "✨ \"Anyone who does even a small act of service is a JivSevak\" ✨",
@@ -768,18 +843,13 @@
                 btn_volunteer: "<i class='fa-solid fa-id-card text-lg'></i> Join as Volunteer (Create Poster)",
                 btn_whatsapp: "<i class='fa-brands fa-whatsapp text-xl'></i> WhatsApp Group (Daily Status)",
                 btn_trust: "<i class='fa-solid fa-handshake-angle'></i> Free Support for Trusts",
-                stat_family: "JivSevak Social Family",
-                stat_views: "Monthly Inspiring Views",
-                stat_days: "Non-Stop Selfless Seva",
-                stat_world: "Village-to-Global Teams",
                 vision_heading: "Your Money, Your Seva, With Your Own Family!",
                 vision_sub: "Our mission is not to collect money, but to inspire every household across the globe to feed and care for voiceless lives with their own hands.",
-                seva_heading: "20+ Small & Daily Animal Welfare Sevas We Do"
+                seva_heading: "Our Daily & Selfless Animal Welfare Sevas"
             }
         };
 
         function setLanguage(lang) {
-            // Update active button styling
             ['gu', 'hi', 'en'].forEach(l => {
                 const btn = document.getElementById('btn-' + l);
                 if (l === lang) {
@@ -791,7 +861,6 @@
                 }
             });
 
-            // Apply translations
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
                 if (translations[lang] && translations[lang][key]) {
