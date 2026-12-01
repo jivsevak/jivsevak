@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="gu">
-<head>   
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>JIVSEVAK PARIVAR (@jivsevak) - વોલેન્ટિયર જોડાઓ</title>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <style> 
+  <style>
     :root {
       --primary: #14532d;
       --primary-dark: #052e16;
@@ -165,7 +165,6 @@
       box-shadow: 0 2px 4px rgba(0,0,0,0.06);
     }
 
-    /* Individual Color Coding for All 8 Sevas */
     .seva-1 { background: linear-gradient(135deg, #fffbeb, #fef3c7); border: 1.5px solid #f59e0b; color: #92400e; }
     .seva-2 { background: linear-gradient(135deg, #fff7ed, #ffedd5); border: 1.5px solid #f97316; color: #9a3412; }
     .seva-3 { background: linear-gradient(135deg, #fefce8, #fef08a); border: 1.5px solid #eab308; color: #854d0e; }
@@ -282,6 +281,14 @@
       box-shadow: 0 0 0 3px rgba(20, 83, 45, 0.12);
     }
 
+    .mobile-hint {
+      font-size: 11.5px;
+      color: #15803d;
+      font-weight: 600;
+      margin-top: 4px;
+      display: block;
+    }
+
     .upload-zone {
       border: 2px dashed #16a34a;
       background: #f0fdf4;
@@ -336,7 +343,7 @@
       background: linear-gradient(135deg, #ecfdf5, #d1fae5);
       border: 2px solid #10b981;
       border-radius: 16px;
-      padding: 14px;
+      padding: 16px;
       margin-top: 14px;
       text-align: center;
     }
@@ -346,6 +353,7 @@
       font-weight: 700;
       color: #065f46;
       margin-bottom: 10px;
+      line-height: 1.5;
     }
 
     .btn-whatsapp {
@@ -353,6 +361,15 @@
       color: #ffffff;
       font-size: 15.5px;
       box-shadow: 0 6px 18px rgba(37, 211, 102, 0.35);
+      margin-bottom: 10px;
+    }
+
+    .btn-wa-photo {
+      background: linear-gradient(135deg, #065f46, #047857);
+      color: #ffffff;
+      font-size: 14.5px;
+      border: 1.5px solid #34d399;
+      box-shadow: 0 5px 15px rgba(6, 95, 70, 0.25);
     }
 
     .share-grid {
@@ -434,7 +451,7 @@
       font-weight: 700;
       color: #15803d;
       background: #dcfce7;
-      padding: 7px 14px;
+      padding: 8px 14px;
       border-radius: 20px;
       display: inline-block;
     }
@@ -451,7 +468,6 @@
       color: #78350f;
     }
 
-    /* Mobile Small Screen Adjustments */
     @media (max-width: 420px) {
       body { padding: 8px; }
       .hero h1 { font-size: 24px; }
@@ -510,7 +526,7 @@
   <div class="form-area">
     <div class="form-header">
       <h2>✨ તમારું HD Volunteer Poster બનાવો</h2>
-      <p>ફોટો અપલોડ કરો — ઓટોમેટિક Volunteer ID સાથે પોસ્ટર બની જશે</p>
+      <p>સાચો ૧૦-આંકડાનો WhatsApp નંબર અને ફોટો અપલોડ કરો — સીધા ગ્રુપમાં જોડાવો</p>
     </div>
 
     <form id="volunteerForm">
@@ -520,8 +536,18 @@
       </div>
 
       <div class="form-group">
-        <label>મોબાઈલ નંબર <span class="opt">(Optional - ફક્ત પરિવારના રેકોર્ડ માટે)</span></label>
-        <input type="tel" id="volMobile" placeholder="દા.ત. 9876543210" maxlength="15">
+        <label>સાચો WhatsApp મોબાઈલ નંબર (ફક્ત ૧૦ આંકડા) <span class="req">*</span></label>
+        <input type="tel"
+               id="volMobile"
+               inputmode="numeric"
+               placeholder="દા.ત. 9876543210"
+               minlength="10"
+               maxlength="10"
+               pattern="[6-9][0-9]{9}"
+               oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10);"
+               title="કૃપા કરીને 6, 7, 8 અથવા 9 થી શરૂ થતો પૂરા 10 આંકડાનો સાચો મોબાઇલ નંબર નાખો"
+               required>
+        <span class="mobile-hint">📌 ફક્ત 10 આંકડાનો સાચો નંબર જ સ્વીકારવામાં આવશે (દા.ત. 9876543210)</span>
       </div>
 
       <div class="form-group">
@@ -549,7 +575,7 @@
         </div>
       </div>
 
-      <button type="submit" class="btn btn-create" id="submitBtn">🎨 મારું HD વોલેન્ટિયર પોસ્ટર બનાવો</button>
+      <button type="submit" class="btn btn-create" id="submitBtn">🎨 મારું HD પોસ્ટર બનાવો & ગ્રુપમાં જોડાવો</button>
     </form>
 
     <!-- Generated Poster Result -->
@@ -567,18 +593,23 @@
       <div class="status-pill" id="statusMsg"></div>
 
       <div class="whatsapp-card">
-        <p>🐾 જીવસેવાના દૈનિક અપડેટ્સ અને વોલેન્ટિયર ટીમ સાથે જોડાવા અમારા WhatsApp ગ્રુપમાં જોડાઓ:</p>
-        <a href="https://chat.whatsapp.com/HHj0iQsahDM5B9nLngv6eR" target="_blank" class="btn btn-whatsapp" id="waJoinBtn">
-          💬 Join JIVSEVAK PARIVAR WhatsApp Group
+        <p>🐾 <b>પગલું ૧:</b> Volunteer WhatsApp ગ્રુપમાં જોડાવો & <b>પગલું ૨:</b> ગ્રુપમાં તમારો HD પોસ્ટર ફોટો શેર કરો:</p>
+        
+        <a href="https://chat.whatsapp.com/B6IXEgle9807bd5HH6Kpyi" target="_blank" class="btn btn-whatsapp" id="waJoinBtn">
+          💬 1. Join JIVSEVAK VOLUNTEERS TEAM Group
         </a>
+
+        <button type="button" class="btn btn-wa-photo" onclick="shareDirect('post')">
+          📤 2. WhatsApp ગ્રુપમાં HD Post ફોટો મોકલો
+        </button>
       </div>
 
       <div class="share-grid">
         <button class="btn btn-direct-post" onclick="shareDirect('post')">
-          📤 Direct Post Share (Insta / FB)
+          📤 Insta / FB Post Share
         </button>
         <button class="btn btn-direct-story" onclick="shareDirect('story')">
-          📲 Direct Story Share (Insta / FB)
+          📲 Insta / FB Story Share
         </button>
       </div>
 
@@ -595,9 +626,9 @@
       </button>
 
       <div class="tag-box">
-        <strong>🔥 હવે શું કરવું?</strong><br>
-        1️⃣ ઉપરના ગ્રીન બટનથી <b>JIVSEVAK PARIVAR WhatsApp Group</b> માં જોડાઓ.<br>
-        2️⃣ <b>Direct Post Share</b> અથવા <b>Direct Story Share</b> પર ક્લિક કરીને Instagram/Facebook પર પોસ્ટ મૂકો અને <b>@jivsevak</b> ને ટેગ કરો! 🙏
+        <strong>🔥 ખાસ સૂચના:</strong><br>
+        1️⃣ ગ્રુપમાં જોડાયા પછી <b>"WhatsApp ગ્રુપમાં HD Post ફોટો મોકલો"</b> બટન દબાવીને ગ્રુપ સિલેક્ટ કરશો એટલે તમારું HD પોસ્ટર અને ID ગ્રુપમાં પોસ્ટ થઈ જશે!<br>
+        2️⃣ Instagram અને Facebook પર પણ પોસ્ટ મૂકીને <b>@jivsevak</b> ને ટેગ કરવાનું ભૂલશો નહીં! 🙏
       </div>
     </div>
   </div>
@@ -607,7 +638,7 @@
 
 <script>
   const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyyvq-9Fn5ELzzjaVJA45smi_PDK25IZTcUo50JlBwW-xxGzaz2orbpFegL30hepmi8/exec";
-  const WHATSAPP_GROUP_URL = "https://chat.whatsapp.com/HHj0iQsahDM5B9nLngv6eR";
+  const WHATSAPP_GROUP_URL = "https://chat.whatsapp.com/B6IXEgle9807bd5HH6Kpyi";
 
   document.getElementById('waJoinBtn').href = WHATSAPP_GROUP_URL;
 
@@ -648,7 +679,16 @@
   form.addEventListener('submit', async function(e) {
     e.preventDefault();
     const name = document.getElementById('volName').value.trim();
-    const mobile = document.getElementById('volMobile').value.trim();
+    const mobileInput = document.getElementById('volMobile');
+    const mobile = mobileInput.value.replace(/\D/g, '');
+
+    // કડક 10-Digit મોબાઇલ નંબર વેલિડેશન (6,7,8,9 થી શરૂ થતો 10 આંકડાનો નંબર અને 9999999999 જેવા ડમી નંબર બ્લોક)
+    if (!/^[6-9]\d{9}$/.test(mobile) || /^(\d)\1{9}$/.test(mobile)) {
+      alert("⚠️ કૃપા કરીને 10 આંકડાનો સાચો WhatsApp મોબાઇલ નંબર નાખો (દા.ત. 9876543210).");
+      mobileInput.focus();
+      return;
+    }
+
     const address = document.getElementById('volAddress').value.trim();
     let insta = document.getElementById('volInsta').value.trim();
     if (insta && !insta.startsWith('@')) insta = '@' + insta;
@@ -677,7 +717,13 @@
         btn.innerText = "✨ ફરીથી પોસ્ટર બનાવો";
         resBox.scrollIntoView({ behavior: 'smooth' });
 
+        // Google Sheet & Drive માં સેવ કરો
         saveToGoogleDrive(currentVolId, name, mobile, address, insta, fb);
+
+        // 2.5 સેકન્ડ પછી ઓટોમેટિક JIVSEVAK VOLUNTEERS TEAM WhatsApp Group ખોલો
+        setTimeout(() => {
+          window.open(WHATSAPP_GROUP_URL, '_blank');
+        }, 2500);
       };
       userImg.src = event.target.result;
     };
@@ -967,7 +1013,7 @@
         } catch (err) {}
       } else {
         downloadImage(type);
-        alert("તમારું પોસ્ટર ડાઉનલોડ થઈ ગયું છે અને કેપ્શન કોપી થઈ ગયું છે!");
+        alert("તમારું HD પોસ્ટર ડાઉનલોડ થઈ ગયું છે! હવે WhatsApp ગ્રુપમાં જઈને ગેલેરીમાંથી આ ફોટો મોકલી દો.");
       }
     }, 'image/png', 1.0);
   }
@@ -998,7 +1044,7 @@
 
   function saveToGoogleDrive(volId, name, mobile, address, instaId, fbName) {
     const statusMsg = document.getElementById('statusMsg');
-    statusMsg.innerText = "⏳ તમારું ID (" + volId + ") JIVSEVAK PARIVAR ના રેકોર્ડમાં સેવ થઈ રહ્યું છે...";
+    statusMsg.innerText = "⏳ તમારું ID (" + volId + ") સેવ થઈ રહ્યું છે અને WhatsApp ગ્રુપ ખુલી રહ્યું છે...";
     const posterImage = getCompressedPoster();
 
     fetch(GOOGLE_SCRIPT_URL, {
@@ -1008,10 +1054,10 @@
       body: JSON.stringify({ volId, name, mobile, address, instaId, fbName, posterImage })
     })
     .then(() => {
-      statusMsg.innerText = "✅ રજીસ્ટ્રેશન સફળ! તમારો ID: " + volId + " — નીચે WhatsApp ગ્રુપમાં જોડાઓ!";
+      statusMsg.innerText = "✅ રજીસ્ટ્રેશન સફળ! ID: " + volId + " — ગ્રુપમાં જોડાઈને તમારું HD પોસ્ટર મોકલો!";
     })
     .catch(() => {
-      statusMsg.innerText = "✅ તમારું ID (" + volId + ") અને HD પોસ્ટર તૈયાર છે!";
+      statusMsg.innerText = "✅ તમારું ID (" + volId + ") તૈયાર છે — નીચેથી ગ્રુપમાં જોડાઈને પોસ્ટર શેર કરો!";
     });
   }
 </script>
