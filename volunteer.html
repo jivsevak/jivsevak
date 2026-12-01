@@ -339,6 +339,11 @@
       margin-top: 8px;
     }
 
+    .btn-create:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+    }
+
     .whatsapp-card {
       background: linear-gradient(135deg, #ecfdf5, #d1fae5);
       border: 2px solid #10b981;
@@ -547,7 +552,7 @@
                oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10);"
                title="કૃપા કરીને 6, 7, 8 અથવા 9 થી શરૂ થતો પૂરા 10 આંકડાનો સાચો મોબાઇલ નંબર નાખો"
                required>
-        <span class="mobile-hint">📌 ફક્ત 10 આંકડાનો સાચો નંબર જ સ્વીકારવામાં આવશે (દા.ત. 9876543210)</span>
+        <span class="mobile-hint">📌 ફક્ત 10 આંકડાનો સાચો નંબર જ સ્વીકારવામાં આવશે (એક નંબર પર એક જ વાર રજિસ્ટ્રેશન થશે)</span>
       </div>
 
       <div class="form-group">
@@ -656,6 +661,16 @@
     lbl.innerText = (input.files && input.files[0]) ? "✅ પસંદ કરેલ: " + input.files[0].name : "કોઈ ફોટો પસંદ કર્યો નથી";
   }
 
+  async function checkDuplicateMobile(mobile) {
+    try {
+      const res = await fetch(GOOGLE_SCRIPT_URL + "?checkMobile=" + encodeURIComponent(mobile));
+      const data = await res.json();
+      return data;
+    } catch (e) {
+      return { exists: false };
+    }
+  }
+
   async function getNextVolunteerId() {
     try {
       const res = await fetch(GOOGLE_SCRIPT_URL);
@@ -682,7 +697,7 @@
     const mobileInput = document.getElementById('volMobile');
     const mobile = mobileInput.value.replace(/\D/g, '');
 
-    // કડક 10-Digit મોબાઇલ નંબર વેલિડેશન (6,7,8,9 થી શરૂ થતો 10 આંકડાનો નંબર અને 9999999999 જેવા ડમી નંબર બ્લોક)
+    // 1. કડક 10-Digit સાચા મોબાઇલ નંબરનું ચેકિંગ
     if (!/^[6-9]\d{9}$/.test(mobile) || /^(\d)\1{9}$/.test(mobile)) {
       alert("⚠️ કૃપા કરીને 10 આંકડાનો સાચો WhatsApp મોબાઇલ નંબર નાખો (દા.ત. 9876543210).");
       mobileInput.focus();
@@ -699,6 +714,18 @@
 
     const btn = document.getElementById('submitBtn');
     btn.disabled = true;
+    btn.innerText = "🔍 મોબાઇલ નંબર ચેક થઈ રહ્યો છે...";
+
+    // 2. Google Sheet માં ચેક કરો કે આ નંબર પહેલેથી રજિસ્ટર્ડ છે કે નહીં
+    const checkResult = await checkDuplicateMobile(mobile);
+    if (checkResult.exists) {
+      alert("⚠️ આ મોબાઇલ નંબર (" + mobile + ") પહેલેથી જ રજિસ્ટર્ડ છે!\n\nતમારો Volunteer ID: " + checkResult.volId + "\nએક નંબર પર ફક્ત એક જ વાર રજિસ્ટ્રેશન થઈ શકે છે.");
+      btn.disabled = false;
+      btn.innerText = "🎨 મારું HD પોસ્ટર બનાવો & ગ્રુપમાં જોડાવો";
+      mobileInput.focus();
+      return;
+    }
+
     btn.innerText = "⏳ ID જનરેટ અને HD પોસ્ટર બની રહ્યું છે...";
 
     currentVolId = await getNextVolunteerId();
