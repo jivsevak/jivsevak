@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jivsevak.github.io/jivsevak/sitemap.xml
