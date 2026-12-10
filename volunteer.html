@@ -3,7 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>JIVSEVAK PARIVAR (@jivsevak) - વોલેન્ટિયર જોડાઓ</title>
+  
+  <!-- Primary SEO -->
+  <title>Volunteer ID Card & Poster | JivSevak Parivar - જીવસેવક પરિવાર</title>
+  <meta name="description" content="JivSevak Parivar Volunteer Registration & Free HD Digital ID Card Generator. Join JivSevak for animal welfare, cow care, bird feeding, and selfless service across Gujarat.">
+  <meta name="keywords" content="JivSevak Volunteer, JivSevak ID Card, JivSevak Parivar, જીવસેવક વોલેન્ટિયર કાર્ડ, જીવસેવક પરિવાર, Jivdaya Volunteer Gujarat">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="JivSevak Parivar">
+  <meta name="theme-color" content="#14532d">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://jivsevak.github.io/volunteer.html">
+
+  <!-- Favicon & Site Icon -->
+  <link rel="icon" type="image/jpeg" sizes="192x192" href="https://jivsevak.github.io/jivsevaklogo.jpg">
+  <link rel="icon" type="image/jpeg" sizes="48x48" href="https://jivsevak.github.io/jivsevaklogo.jpg">
+  <link rel="shortcut icon" href="https://jivsevak.github.io/jivsevaklogo.jpg">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://jivsevak.github.io/jivsevaklogo.jpg">
+
+  <!-- Open Graph SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="gu_IN">
+  <meta property="og:site_name" content="JivSevak Parivar">
+  <meta property="og:title" content="JivSevak Parivar - તમારું HD Volunteer ID Card બનાવો">
+  <meta property="og:description" content="જીવસેવક પરિવારમાં મફત જોડાઓ, તમારું યુનિક Volunteer ID (JS26-001...) મેળવો અને HD ડિજિટલ પોસ્ટર ડાઉનલોડ કરો.">
+  <meta property="og:url" content="https://jivsevak.github.io/volunteer.html">
+  <meta property="og:image" content="https://jivsevak.github.io/jivsevak-og.png">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JivSevak Parivar - Volunteer ID Card Generator">
+  <meta name="twitter:description" content="Create your free JivSevak Parivar HD Volunteer Poster & ID Card.">
+  <meta name="twitter:image" content="https://jivsevak.github.io/jivsevak-og.png">
+
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -16,7 +48,7 @@
       --bg: linear-gradient(135deg, #ecfdf5 0%, #fefce8 50%, #fff7ed 100%);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     html, body {
       font-family: 'Noto Sans Gujarati', 'Poppins', sans-serif;
@@ -43,11 +75,46 @@
       border: 1.5px solid rgba(20, 83, 45, 0.14);
     }
 
+    /* Top Home Bar */
+    .top-nav {
+      background: #032210;
+      padding: 8px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(253, 224, 71, 0.2);
+    }
+
+    .home-link {
+      color: #fde047;
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 5px 12px;
+      border-radius: 50px;
+      transition: 0.2s;
+    }
+
+    .home-link:hover {
+      background: rgba(253, 224, 71, 0.25);
+    }
+
+    .top-handle {
+      color: #a7f3d0;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: 'Poppins', sans-serif;
+    }
+
     /* Hero Section */
     .hero {
       background: linear-gradient(135deg, #052e16 0%, #14532d 60%, #166534 100%);
       color: #fff;
-      padding: 28px 20px 26px;
+      padding: 24px 20px 26px;
       text-align: center;
       border-bottom: 5px solid var(--gold);
     }
@@ -485,10 +552,18 @@
 <body>
 
 <div class="wrapper">
+  <!-- Top Navigation Bar -->
+  <div class="top-nav">
+    <a href="index.html" class="home-link">🏠 મુખ્ય વેબસાઇટ (Home)</a>
+    <span class="top-handle">@jivsevak</span>
+  </div>
+
   <!-- Hero Section -->
   <div class="hero">
     <div class="logo-circle">
-      <img src="jivsevaklogo.jpg" alt="Jivsevak Parivar" id="orgLogo">
+      <img src="jivsevaklogo.jpg"
+           onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=JS&background=14532d&color=fff&size=160&bold=true';"
+           alt="Jivsevak Parivar" id="orgLogo">
     </div>
     <div class="motto-pill">💚 સેવા • શ્રદ્ધા • વિશ્વાસ 💚</div>
     <h1>JIVSEVAK PARIVAR</h1>
@@ -697,7 +772,6 @@
     const mobileInput = document.getElementById('volMobile');
     const mobile = mobileInput.value.replace(/\D/g, '');
 
-    // 1. કડક 10-Digit સાચા મોબાઇલ નંબરનું ચેકિંગ
     if (!/^[6-9]\d{9}$/.test(mobile) || /^(\d)\1{9}$/.test(mobile)) {
       alert("⚠️ કૃપા કરીને 10 આંકડાનો સાચો WhatsApp મોબાઇલ નંબર નાખો (દા.ત. 9876543210).");
       mobileInput.focus();
@@ -716,7 +790,6 @@
     btn.disabled = true;
     btn.innerText = "🔍 મોબાઇલ નંબર ચેક થઈ રહ્યો છે...";
 
-    // 2. Google Sheet માં ચેક કરો કે આ નંબર પહેલેથી રજિસ્ટર્ડ છે કે નહીં
     const checkResult = await checkDuplicateMobile(mobile);
     if (checkResult.exists) {
       alert("⚠️ આ મોબાઇલ નંબર (" + mobile + ") પહેલેથી જ રજિસ્ટર્ડ છે!\n\nતમારો Volunteer ID: " + checkResult.volId + "\nએક નંબર પર ફક્ત એક જ વાર રજિસ્ટ્રેશન થઈ શકે છે.");
@@ -744,10 +817,8 @@
         btn.innerText = "✨ ફરીથી પોસ્ટર બનાવો";
         resBox.scrollIntoView({ behavior: 'smooth' });
 
-        // Google Sheet & Drive માં સેવ કરો
         saveToGoogleDrive(currentVolId, name, mobile, address, insta, fb);
 
-        // 2.5 સેકન્ડ પછી ઓટોમેટિક JIVSEVAK VOLUNTEERS TEAM WhatsApp Group ખોલો
         setTimeout(() => {
           window.open(WHATSAPP_GROUP_URL, '_blank');
         }, 2500);
@@ -776,7 +847,6 @@
     const innerH = 432;
     const cx = innerX + innerW / 2;
 
-    // 1. "સેવોક" વાળો જૂનો ભાગ સંપૂર્ણ ઢાંકીને સાચું લખાણ લખો
     postCtx.fillStyle = '#094320';
     postCtx.fillRect(innerX + 2, 324, innerW - 4, 52);
     
@@ -789,11 +859,9 @@
     postCtx.font = '600 12.5px "Noto Sans Gujarati", sans-serif';
     postCtx.fillText('"ઉત્તમ દિવસ જીવ સેવા રસ — નાનો દાણો, મોટું પુણ્ય"', cx, 370);
 
-    // 2. અંદરનું મુખ્ય લીલું કાર્ડ
     postCtx.fillStyle = '#0a4a24';
     postCtx.fillRect(innerX, innerY, innerW, innerH);
 
-    // 3. યુઝરનો મોટો HD ફોટો (Radius 160)
     const cy = 548;
     const r = 160;
 
@@ -1013,7 +1081,7 @@
   function getShareCaption() {
     const name = document.getElementById('volName').value.trim();
     const address = document.getElementById('volAddress').value.trim();
-    return `💚🐾 ગૌરવશાળી સેવક (${currentVolId}) - JIVSEVAK PARIVAR (@jivsevak) 🕊️\n\nહું ${name} (${address}) આજથી અબોલ પશુ-પક્ષીઓની સેવા અને માનવતાના આ પવિત્ર અભિયાન "JIVSEVAK PARIVAR" સાથે જોડાયો છું! 🙏\n\n"યુવા શક્તિ જોડાશે, તો જીવસેવાનું અભિયાન આગળ વધશે!"\nતમે પણ જોડાવા માટે ફોલો કરો: @jivsevak\n\n#JivsevakParivar #Jivsevak #YouthForSeva #જીવદયા #ગૌસેવા #AnimalWelfare #GujaratVolunteers`;
+    return `💚🐾 ગૌરવશાળી સેવક (${currentVolId}) - JIVSEVAK PARIVAR (@jivsevak) 🕊️\n\nહું ${name} (${address}) આજથી અબોલ પશુ-પક્ષીઓની સેવા અને માનવતાના આ પવિત્ર અભિયાન "JIVSEVAK PARIVAR" સાથે જોડાયો છું! 🙏\n\n"યુવા શક્તિ જોડાશે, તો જીવસેવાનું અભિયાન આગળ વધશે!"\nતમે પણ જોડાવા માટે ફોલો કરો: @jivsevak\nવેબસાઇટ: https://jivsevak.github.io/\n\n#JivsevakParivar #Jivsevak #YouthForSeva #જીવદયા #ગૌસેવા #AnimalWelfare #GujaratVolunteers`;
   }
 
   function copyCaption() {
