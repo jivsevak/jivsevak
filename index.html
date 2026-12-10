@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-     <!-- SEO Title -->
-   
-<!-- Primary SEO -->
+    
+    <!-- Primary SEO -->
     <title>JivSevak | JivSevak Parivar - જીવસેવક પરિવાર (Official Website)</title>
     <meta name="description" content="JivSevak (JivSevak Parivar / જીવસેવક પરિવાર) is a Gujarat-based animal welfare, rescue, and Jivdaya community. Join JivSevak for free animal feeding, volunteer ID cards, and trust digital support.">
     <meta name="keywords" content="JivSevak, Jiv Sevak, JivSevak Parivar, JivSevak Family, જીવસેવક, જીવસેવક પરિવાર, Jivdaya Gujarat, Animal Welfare Gandhinagar, Animal Rescue Gujarat">
@@ -13,30 +12,32 @@
     <meta name="author" content="JivSevak Parivar">
     <meta name="theme-color" content="#066699">
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://jivsevak.github.io/jivsevak/">
-<!-- Favicon & Site Icon for Google Search & Browser Tab -->
-    <link rel="icon" type="image/jpeg" sizes="192x192" href="https://jivsevak.github.io/jivsevak/jivsevaklogo.jpg">
-    <link rel="icon" type="image/jpeg" sizes="48x48" href="https://jivsevak.github.io/jivsevak/jivsevaklogo.jpg">
-    <link rel="shortcut icon" href="https://jivsevak.github.io/jivsevak/jivsevaklogo.jpg">
-    <link rel="apple-touch-icon" sizes="180x180" href="https://jivsevak.github.io/jivsevak/jivsevaklogo.jpg">
+    <!-- Canonical URL (Root Domain) -->
+    <link rel="canonical" href="https://jivsevak.github.io/">
+
+    <!-- Favicon & Site Icon for Google Search & Browser Tab -->
+    <link rel="icon" type="image/jpeg" sizes="192x192" href="https://jivsevak.github.io/jivsevaklogo.jpg">
+    <link rel="icon" type="image/jpeg" sizes="48x48" href="https://jivsevak.github.io/jivsevaklogo.jpg">
+    <link rel="shortcut icon" href="https://jivsevak.github.io/jivsevaklogo.jpg">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://jivsevak.github.io/jivsevaklogo.jpg">
+
     <!-- Open Graph SEO -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="gu_IN">
     <meta property="og:site_name" content="JivSevak Parivar">
     <meta property="og:title" content="JivSevak Parivar | જીવસેવક પરિવાર">
     <meta property="og:description" content="જીવદયા એ જ સાચી સેવા. જીવસેવક પરિવારમાં જોડાઓ અને અબોલ જીવોની સેવા, રેસ્ક્યુ અને સંભાળના અભિયાનમાં સહભાગી બનો.">
-    <meta property="og:url" content="https://jivsevak.github.io/jivsevak/">
-    <meta property="og:image" content="https://jivsevak.github.io/jivsevak/jivsevak-og.png">
-   
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="JivSevak Parivar - જીવદયા એ જ સાચી સેવા">
+    <meta property="og:url" content="https://jivsevak.github.io/">
+    <meta property="og:image" content="https://jivsevak.github.io/jivsevak-og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="JivSevak Parivar - જીવદયા એ જ સાચી સેવા">
+
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="JivSevak Parivar | જીવસેવક પરિવાર">
     <meta name="twitter:description" content="Join JivSevak Parivar for animal welfare, rescue and selfless service.">
-   <meta name="twitter:image" content="https://jivsevak.github.io/jivsevak/jivsevak-og.png">
+    <meta name="twitter:image" content="https://jivsevak.github.io/jivsevak-og.png">
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -62,31 +63,51 @@
                 }
             }
         }
-        
     </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://jivsevak.github.io/jivsevak/#organization",
-  "name": "JivSevak Parivar",
-  "alternateName": [
-    "JivSevak",
-    "જીવસેવક પરિવાર",
-    "JivSevak Family"
-  ],
-  "url": "https://jivsevak.github.io/jivsevak/",
-  "logo": "https://jivsevak.github.io/jivsevak/jivsevaklogo.jpg",
-  "description": "JivSevak Parivar is a Gujarat-based community dedicated to animal welfare, animal rescue, Jivdaya, feeding and caring for voiceless animals.",
-  "knowsAbout": [
-    "Animal Welfare",
-    "Jivdaya",
-    "Animal Rescue",
-    "Bird Care",
-    "Volunteer Activities"
-  ]
-}
-</script>
+
+    <!-- Structured Data (WebSite + Organization + Social Profiles) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://jivsevak.github.io/#website",
+          "url": "https://jivsevak.github.io/",
+          "name": "JivSevak Parivar",
+          "alternateName": ["JivSevak", "Jiv Sevak", "જીવસેવક પરિવાર"],
+          "inLanguage": ["gu", "hi", "en"]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://jivsevak.github.io/#organization",
+          "name": "JivSevak Parivar",
+          "alternateName": [
+            "JivSevak",
+            "Jiv Sevak",
+            "જીવસેવક પરિવાર",
+            "JivSevak Family"
+          ],
+          "url": "https://jivsevak.github.io/",
+          "logo": "https://jivsevak.github.io/jivsevaklogo.jpg",
+          "description": "JivSevak Parivar is a Gujarat-based community dedicated to animal welfare, animal rescue, Jivdaya, feeding and caring for voiceless animals.",
+          "sameAs": [
+            "https://www.instagram.com/jivsevak",
+            "https://www.facebook.com/jivsevak/?hl=en",
+            "https://www.youtube.com/@jivsevak"
+          ],
+          "knowsAbout": [
+            "Animal Welfare",
+            "Jivdaya",
+            "Animal Rescue",
+            "Bird Care",
+            "Volunteer Activities"
+          ]
+        }
+      ]
+    }
+    </script>
+
     <style>
         *, *::before, *::after {
             box-sizing: border-box;
@@ -171,7 +192,6 @@
             box-shadow: 0 2px 6px rgba(6, 102, 153, 0.35);
         }
     </style>
-    
 </head>
 <body class="antialiased selection:bg-[#066699] selection:text-white">
 
