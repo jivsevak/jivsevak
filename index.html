@@ -1339,11 +1339,43 @@
         }
 
         // Handle Business Development Form Submit
+       // Handle Business Development Form Submit -> Direct WhatsApp to 7874637877
         function handleBizSubmit(e) {
             e.preventDefault();
-            document.getElementById('bizSuccess').classList.remove('hidden');
+            const bname = document.getElementById('bname').value.trim();
+            const bphone = document.getElementById('bphone').value.trim();
+            const bcity = document.getElementById('bcity').value.trim();
+            const bservice = document.getElementById('bservice').value;
+            const bidea = document.getElementById('bidea').value.trim() || "નવો બિઝનેસ શરૂ કરવો છે";
+
+            const waNumber = "917874637877";
+            const msg = `💼 *નવી બિઝનેસ ઇન્ક્વાયરી - JivSevak Development* 🚀\n\n` +
+                        `👤 *નામ:* ${bname}\n` +
+                        `📞 *મોબાઇલ:* ${bphone}\n` +
+                        `📍 *શહેર/ગામ:* ${bcity}\n` +
+                        `🛠️ *જરૂરી સેવા:* ${bservice}\n` +
+                        `💡 *બિઝનેસ વિગત:* ${bidea}\n\n` +
+                        `કૃપા કરીને આગળની પ્રક્રિયા અને માર્ગદર્શન આપશો. 🙏`;
+
+            const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
+
+            const successBox = document.getElementById('bizSuccess');
+            successBox.innerHTML = `
+                ✅ તમારી વિગત તૈયાર છે! સીધા <b>7874637877</b> પર WhatsApp મેસેજ મોકલવા નીચે ક્લિક કરો:
+                <div class="mt-2.5 flex flex-wrap justify-center gap-2">
+                    <a href="${waUrl}" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow">
+                        <i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp પર ઇન્ક્વાયરી મોકલો (7874637877)
+                    </a>
+                    <a href="tel:+917874637877" class="bg-[#066699] hover:bg-[#044a70] text-white px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow">
+                        <i class="fa-solid fa-phone mr-1"></i> ડાયરેક્ટ કૉલ કરો
+                    </a>
+                </div>
+            `;
+            successBox.classList.remove('hidden');
+
+            // ઓટોમેટિક WhatsApp ચેટ ખોલો
+            window.open(waUrl, '_blank');
             document.getElementById('bizDevForm').reset();
-            window.scrollTo({ top: document.getElementById('bizSuccess').offsetTop - 130, behavior: 'smooth' });
         }
 
         // Select Package from Trust Digital Studio Cards
@@ -1363,11 +1395,40 @@
         }
 
         // Handle General Family Join Form Submit
-        function handleFormSubmit(e) {
+        // Handle Trust Digital Studio Inquiry Submit -> Direct WhatsApp to 7874637877
+        function handleStudioSubmit(e) {
             e.preventDefault();
-            document.getElementById('successAlert').classList.remove('hidden');
-            document.getElementById('jivsevakForm').reset();
-            window.scrollTo({ top: document.getElementById('successAlert').offsetTop - 120, behavior: 'smooth' });
+            const sname = document.getElementById('sname').value.trim();
+            const sphone = document.getElementById('sphone').value.trim();
+            const ssocial = document.getElementById('ssocial').value.trim() || "-";
+            const spackage = document.getElementById('spackage').value;
+
+            const waNumber = "917874637877";
+            const msg = `🚀 *નવી ટ્રસ્ટ / ડિજિટલ સપોર્ટ ઇન્ક્વાયરી - JivSevak* 🙏\n\n` +
+                        `🏛️ *નામ / ટ્રસ્ટ:* ${sname}\n` +
+                        `📞 *મોબાઇલ:* ${sphone}\n` +
+                        `📱 *Social ID:* ${ssocial}\n` +
+                        `🛠️ *જરૂરી સેવા:* ${spackage}\n\n` +
+                        `કૃપા કરીને વધુ માહિતી આપશો. 🙏`;
+
+            const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
+
+            const studioBox = document.getElementById('studioSuccess');
+            studioBox.innerHTML = `
+                ✅ તમારી વિગત તૈયાર છે! સીધા <b>7874637877</b> પર WhatsApp મોકલવા નીચે ક્લિક કરો:
+                <div class="mt-2.5 flex flex-wrap justify-center gap-2">
+                    <a href="${waUrl}" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow">
+                        <i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp મોકલો (7874637877)
+                    </a>
+                    <a href="tel:+917874637877" class="bg-[#066699] hover:bg-[#044a70] text-white px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow">
+                        <i class="fa-solid fa-phone mr-1"></i> કૉલ કરો
+                    </a>
+                </div>
+            `;
+            studioBox.classList.remove('hidden');
+
+            window.open(waUrl, '_blank');
+            document.getElementById('digitalStudioForm').reset();
         }
 
         const translations = {
